@@ -18,8 +18,9 @@
         <span>encore<span class="brand-dot">.</span></span>
       </a>
       <nav aria-label="Page navigation">
-        <a href="#install">How to install</a>
-        <a href="https://github.com/Malon0825/encore-karaoke-release/releases/tag/v0.1.22">Release notes <span aria-hidden="true">↗</span></a>
+        <a class="wide-nav" href="#install">How to install</a>
+        <a href="#midi">MIDI songs</a>
+        <a class="wide-nav" href="https://github.com/Malon0825/encore-karaoke-release/releases/tag/v0.1.22">Release notes <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -66,6 +67,38 @@
         <li>Open the APK from your browser or Downloads.</li>
         <li>If Android asks, allow installs from the app opening the file, then return to the installer.</li>
       </ol>
+    </section>
+
+    <section class="shell midi-guide" id="midi" aria-labelledby="midi-title">
+      <div>
+        <h2 id="midi-title">Add MIDI songs to Encore</h2>
+        <p>Encore starts with an empty songbook. Import your own <code>.mid</code>, <code>.midi</code>, or <code>.kar</code> files, or try one of the starter songs.</p>
+        <ol>
+          <li>Download a starter song on your Android device, or save your own MIDI/KAR files to <strong>Downloads</strong>.</li>
+          <li>In Encore, tap <strong>Songbook</strong>, then <strong>Add songs</strong>, then <strong>Choose karaoke files</strong>.</li>
+          <li>Open <strong>Downloads</strong> in the Android file picker and choose your song files. Tap <strong>Select</strong> if the picker asks you to confirm.</li>
+          <li>Find the imported song in <strong>Songbook</strong> and tap <strong>Play</strong>.</li>
+        </ol>
+      </div>
+
+      <div class="starter-songs">
+        <h3 id="starter-songs-title">Starter songs</h3>
+        <p>Two original karaoke tracks with timed lyrics. Download the files individually.</p>
+        <ul class="song-files" aria-labelledby="starter-songs-title">
+          <li>
+            <a class="song-file" href="songs/encore-light-the-room.kar" download="Encore - Light the Room.kar" aria-label="Download Light the Room (KAR)">
+              <span><strong>Light the Room</strong><small>KAR · 46 seconds</small></span>
+              <span class="song-action" aria-hidden="true">Download ↓</span>
+            </a>
+          </li>
+          <li>
+            <a class="song-file" href="songs/encore-one-more-chorus.mid" download="Encore - One More Chorus.mid" aria-label="Download One More Chorus (MIDI)">
+              <span><strong>One More Chorus</strong><small>MIDI · 41 seconds</small></span>
+              <span class="song-action" aria-hidden="true">Download ↓</span>
+            </a>
+          </li>
+        </ul>
+      </div>
     </section>
   </main>
 
