@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf8f3">
-  <meta name="description" content="Download Encore Karaoke for Android. Sing to local karaoke videos and MIDI/KAR tracks, and let friends queue songs from their phones.">
+  <meta name="description" content="Download Encore Karaoke for Android. Sing to MIDI/KAR tracks offline and find missing songs on YouTube.">
   <title>Encore Karaoke for Android</title>
   <link rel="canonical" href="https://malon0825.github.io/encore-karaoke-release/">
   <link rel="icon" type="image/png" href="assets/encore-icon.png">
@@ -20,7 +20,7 @@
       <nav aria-label="Page navigation">
         <a class="wide-nav" href="#install">How to install</a>
         <a href="#midi">MIDI songs</a>
-        <a class="wide-nav" href="https://github.com/Malon0825/encore-karaoke-release/releases/tag/v0.1.22">Release notes <span aria-hidden="true">↗</span></a>
+        <a class="wide-nav" href="https://github.com/Malon0825/encore-karaoke-release/releases/tag/v0.1.23">Release notes <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -30,10 +30,10 @@
       <div class="hero-copy">
         <p class="platform">Encore Karaoke for Android</p>
         <h1 id="hero-title">Your songs.<br><em>Your stage.</em></h1>
-        <p class="intro">Sing to your own karaoke videos and MIDI/KAR tracks. Open a room so friends can pick their songs and join the queue from their phones.</p>
+        <p class="intro">Sing to MIDI/KAR tracks and compressed song packs offline. Encore searches YouTube when a title or artist is missing from your songbook.</p>
         <div class="download">
-          <a class="button" href="https://github.com/Malon0825/encore-karaoke-release/releases/download/v0.1.22/Encore-0.1.22-android-arm64.apk">Download APK <span aria-hidden="true">↓</span></a>
-          <p class="compatibility">Version 0.1.22 <span aria-hidden="true">·</span> ARM64 <span aria-hidden="true">·</span> Android 7 or later</p>
+          <a class="button" href="https://github.com/Malon0825/encore-karaoke-release/releases/download/v0.1.23/Encore-0.1.23-android-arm64.apk">Download APK <span aria-hidden="true">↓</span></a>
+          <p class="compatibility">Version 0.1.23 <span aria-hidden="true">·</span> ARM64 <span aria-hidden="true">·</span> Android 7 or later</p>
         </div>
       </div>
       <figure class="hero-image">
@@ -44,7 +44,7 @@
     <section class="shell features" aria-label="Encore features">
       <div>
         <h2>Bring your songbook</h2>
-        <p>Import karaoke videos and MIDI/KAR files for offline playback.</p>
+        <p>Import MIDI/KAR files or a compressed .encore song pack for offline playback.</p>
       </div>
       <div>
         <h2>Follow the lyrics</h2>
@@ -58,13 +58,13 @@
 
     <section class="shell install" id="install" aria-labelledby="install-title">
       <div>
-        <h2 id="install-title">Install Encore</h2>
+        <h2 id="install-title">Install or update Encore</h2>
         <p>For Android devices with a 64-bit ARM processor.</p>
-        <a class="secondary-link" href="https://github.com/Malon0825/encore-karaoke-release/releases/download/v0.1.22/Encore-0.1.22-android-arm64.apk.sha256">Download SHA-256 checksum <span aria-hidden="true">↗</span></a>
+        <a class="secondary-link" href="https://github.com/Malon0825/encore-karaoke-release/releases/download/v0.1.23/Encore-0.1.23-android-arm64.apk.sha256">Download SHA-256 checksum <span aria-hidden="true">↗</span></a>
       </div>
       <ol>
         <li>Download the signed APK to your Android device.</li>
-        <li>Open the APK from your browser or Downloads.</li>
+        <li>Open the APK from your browser or Downloads. If Encore is already installed, tap Update.</li>
         <li>If Android asks, allow installs from the app opening the file, then return to the installer.</li>
       </ol>
     </section>
@@ -72,9 +72,9 @@
     <section class="shell midi-guide" id="midi" aria-labelledby="midi-title">
       <div>
         <h2 id="midi-title">Add MIDI songs to Encore</h2>
-        <p>Encore starts with an empty songbook. Import your own <code>.mid</code>, <code>.midi</code>, or <code>.kar</code> files, or try one of the starter songs.</p>
+        <p>Import a <code>.encore</code> song pack, your own <code>.mid</code>, <code>.midi</code>, or <code>.kar</code> files, or try one of the starter songs. For automatic YouTube search when a song is missing locally, add a YouTube Data API key in Encore Settings.</p>
         <ol>
-          <li>Download a starter song on your Android device, or save your own MIDI/KAR files to <strong>Downloads</strong>.</li>
+          <li>Download a starter song on your Android device, or save your own MIDI/KAR files or song packs to <strong>Downloads</strong>.</li>
           <li>In Encore, tap <strong>Songbook</strong>, then <strong>Add songs</strong>, then <strong>Choose karaoke files</strong>.</li>
           <li>Open <strong>Downloads</strong> in the Android file picker and choose your song files. Tap <strong>Select</strong> if the picker asks you to confirm.</li>
           <li>Find the imported song in <strong>Songbook</strong> and tap <strong>Play</strong>.</li>
