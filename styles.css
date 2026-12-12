@@ -144,6 +144,10 @@ summary { font-weight: 700; cursor: pointer; margin-bottom: 1rem; }
   .song-action { font-size: 0; }
   .song-action svg { width: 21px; }
 }
+@media (max-width: 430px) {
+  .download .button { width: 100%; justify-content: center; }
+  .download .button:nth-child(2) { order: -1; }
+}
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
