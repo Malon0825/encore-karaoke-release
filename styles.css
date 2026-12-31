@@ -107,6 +107,7 @@ h1 em { color: var(--accent); }
 .song-file:hover { background: #352527; }
 .song-action { gap: .32rem; }
 summary { font-weight: 700; cursor: pointer; margin-bottom: 1rem; }
+details + details { margin-top: 1.4rem; }
 @media (min-width: 1800px) {
   .hero-image { right: calc(50% - 990px); mask-image: linear-gradient(to left, transparent, black 20%); }
 }
